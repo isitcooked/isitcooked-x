@@ -1,15 +1,33 @@
 {
-  "generated_at": "2026-11-28T15:00:12.855059+00:00",
+  "generated_at": "2026-11-28T20:05:50.712525+00:00",
   "account": "@isitcooked1",
   "requires_human_review": true,
   "items": [
     {
-      "pillar": "culture",
-      "headline": "THE CHART: +400%",
-      "subhead": "MY ENTRY: the exact local top.",
-      "text": "The chart before I buy: +400%\n\nThe chart after I buy: a forensic investigation.\n\nChasing is not a strategy.\n\nSignal before noise.",
-      "type": "editorial",
-      "priority": 50
+      "type": "signal",
+      "priority": 78,
+      "text": "COOKED RADAR · SOLANA\n\n$BITGOIN entered the radar.\nThe candle caught attention. The order flow earned a closer look.\n\n1H volume: $68.9K\nLiquidity: $29.6K\nBuy/sell: 608/486\n1H move: +72.9%\nCooked Score: 78/100\n\n--- THREAD ---\n\n$BITGOIN · RISK CHECK\n\nPromising, not proven. Liquidity and holder behavior still matter.\n\nCA: 6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ\nhttps://dexscreener.com/solana/hfvpb5t7lznsxocprijajwxpaws7c7vjuorwnlorgreb\n\nSignal before noise. NFA.",
+      "thread": [
+        "COOKED RADAR · SOLANA\n\n$BITGOIN entered the radar.\nThe candle caught attention. The order flow earned a closer look.\n\n1H volume: $68.9K\nLiquidity: $29.6K\nBuy/sell: 608/486\n1H move: +72.9%\nCooked Score: 78/100",
+        "$BITGOIN · RISK CHECK\n\nPromising, not proven. Liquidity and holder behavior still matter.\n\nCA: 6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ\nhttps://dexscreener.com/solana/hfvpb5t7lznsxocprijajwxpaws7c7vjuorwnlorgreb\n\nSignal before noise. NFA."
+      ],
+      "signal": {
+        "chain": "solana",
+        "address": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+        "name": "Retarded Bitcoin",
+        "symbol": "BITGOIN",
+        "url": "https://dexscreener.com/solana/hfvpb5t7lznsxocprijajwxpaws7c7vjuorwnlorgreb",
+        "age_minutes": 1248.6,
+        "liquidity": 29648.37,
+        "volume_h1": 68881.08,
+        "change_m5": -3.25,
+        "change_h1": 72.86,
+        "buys_h1": 608,
+        "sells_h1": 486,
+        "fdv": 170879.0,
+        "score": 78,
+        "image_url": "https://cdn.dexscreener.com/cms/images/wbQR-O9vekz7PUdd?width=800&height=800&quality=95&format=auto"
+      }
     }
   ]
 }
