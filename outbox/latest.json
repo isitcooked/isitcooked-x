@@ -1,15 +1,33 @@
 {
-  "generated_at": "2026-11-29T10:05:27.962986+00:00",
+  "generated_at": "2026-11-29T14:58:49.707879+00:00",
   "account": "@isitcooked1",
   "requires_human_review": true,
   "items": [
     {
-      "pillar": "authority",
-      "headline": "PUBLIC RECEIPTS > HYPE",
-      "subhead": "Wins and losses stay visible.",
-      "text": "Anyone can screenshot a winner.\n\nAuthority starts when every signal gets a public receipt — including the ugly ones.\n\nNo deleted misses. No invented certainty.\n\nSignal before noise.",
-      "type": "editorial",
-      "priority": 50
+      "type": "signal",
+      "priority": 93,
+      "text": "COOKED RADAR · SOLANA\n\n$MemeGuys entered the radar.\nEarly momentum is forming — but momentum is not proof.\n\n1H volume: $111.5K\nLiquidity: $64.4K\nBuy/sell: 9976/5802\n1H move: +22.2%\nCooked Score: 93/100\n\n--- THREAD ---\n\n$MemeGuys · RISK CHECK\n\nFast markets reverse fast. Verify the contract and size risk accordingly.\n\nCA: 5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump\nhttps://dexscreener.com/solana/9xc2rs9cdpfxjn7g528bc7rr6nhe6n5vow4zejwzhuii\n\nSignal before noise. NFA.",
+      "thread": [
+        "COOKED RADAR · SOLANA\n\n$MemeGuys entered the radar.\nEarly momentum is forming — but momentum is not proof.\n\n1H volume: $111.5K\nLiquidity: $64.4K\nBuy/sell: 9976/5802\n1H move: +22.2%\nCooked Score: 93/100",
+        "$MemeGuys · RISK CHECK\n\nFast markets reverse fast. Verify the contract and size risk accordingly.\n\nCA: 5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump\nhttps://dexscreener.com/solana/9xc2rs9cdpfxjn7g528bc7rr6nhe6n5vow4zejwzhuii\n\nSignal before noise. NFA."
+      ],
+      "signal": {
+        "chain": "solana",
+        "address": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+        "name": "Meme Guys",
+        "symbol": "MemeGuys",
+        "url": "https://dexscreener.com/solana/9xc2rs9cdpfxjn7g528bc7rr6nhe6n5vow4zejwzhuii",
+        "age_minutes": 686.3,
+        "liquidity": 64431.12,
+        "volume_h1": 111489.11,
+        "change_m5": 3.94,
+        "change_h1": 22.17,
+        "buys_h1": 9976,
+        "sells_h1": 5802,
+        "fdv": 764771.0,
+        "score": 93,
+        "image_url": "https://cdn.dexscreener.com/cms/images/_Ei5K57hu3ebvenO?width=800&height=800&quality=95&format=auto"
+      }
     }
   ]
 }
