@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T20:07:40.349923+00:00",
+  "generated_at": "2026-11-30T10:38:55.541438+00:00",
   "account": "@isitcooked1",
   "requires_human_review": true,
   "items": [
     {
-      "pillar": "culture",
-      "headline": "ME: I WILL WAIT",
-      "subhead": "Also me: buys candle number nine.",
-      "text": "Me: I’ll wait for confirmation.\n\nAlso me after nine green candles: this entry looks early.\n\nThe market charges tuition for impatience.\n\nSignal before noise.",
+      "pillar": "conversation",
+      "headline": "WHAT MAKES YOU SKIP?",
+      "subhead": "One red flag. No second chances.",
+      "text": "You get one reason to reject a new memecoin instantly.\n\nLow liquidity?\nConcentrated holders?\nUnlocked LP?\nAnonymous team?\nFake engagement?\n\nWhat is your non-negotiable red flag?\n\nSignal before noise.",
       "type": "editorial",
       "priority": 50
     }
